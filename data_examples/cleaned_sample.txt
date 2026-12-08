@@ -1,0 +1,30 @@
+*CHI:	six .
+%mor:	num|six .
+*CHI:	it's finished .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|finish-Part-Past-S .
+*CHI:	my birthday's finished .
+%mor:	pron|my-Prs-Gen-S1 noun|birthday~aux|be-Fin-Ind-Pres-S3 verb|finish-Part-Past-S .
+*CHI:	     it .
+%mor:	pron|it-Prs-Acc-S3 .
+*CHI:	two .
+%mor:	num|two .
+*CHI:	three .
+%mor:	num|three .
+*CHI:	mmhm .
+%mor:	intj|mmhm .
+*CHI:	I don't know .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+*CHI:	when I  go to grade one , it's my birthday .
+%mor:	adv|when pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Pres-S1 adp|to noun|grade num|one cm|cm pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 pron|my-Prs-Gen-S1 noun|birthday .
+*CHI:	mmhm .
+%mor:	intj|mmhm .
+*CHI:	yeah .
+%mor:	intj|yeah .
+*CHI:	yeah .
+%mor:	intj|yeah .
+*CHI:	yeah .
+%mor:	intj|yeah .
+*CHI:	mmhm .
+%mor:	intj|mmhm .
+*CHI:	yeah .
+%mor:	intj|yeah .

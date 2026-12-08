@@ -1,0 +1,30 @@
+@UTF8
+@PID:	11312/c-00001680-1
+@Begin
+@Languages:	eng
+@Participants:	EXP Investigator, CHI Target_Child, MOT Mother
+@ID:	eng|Paradis|EXP|||||Investigator|||
+@ID:	eng|Paradis|CHI|6;01.10|female|||Target_Child|||
+@ID:	eng|Paradis|MOT||female|||Mother|||
+@Birth of CHI:	20-MAY-1996
+@L1 of CHI:	far
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=eng | 2026-05-07T00:53:56-04:00]
+@Transcriber:	Lindsay
+@Date:	30-JUN-2002
+@Situation:	Spontaneous language with a semi-structured interview format. For interview questions see readme. Months of exposure to English: 10
+@Types:	long, toyplay, biling
+*EXP:	how old are you ?
+%mor:	adv|how adj|old-S1 aux|be-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 ?
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|COP 4|2|NSUBJ 5|2|PUNCT
+*CHI:	(.) &-um (.) .
+*CHI:	six .
+%mor:	num|six .
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	six !
+%mor:	num|six !
+%gra:	1|0|ROOT 2|1|PUNCT
+*EXP:	<and when's your> [<] birthday ?
+%mor:	cconj|and adv|when~aux|be-Fin-Ind-Pres-S3 pron|your-Prs-Gen-S2 noun|birthday ?
+%gra:	1|2|CC 2|0|ROOT 3|2|COP 4|5|NMOD-POSS 5|2|NSUBJ 6|2|PUNCT
+*CHI:	(.) &-um (.) .
+*CHI:	it's finished .

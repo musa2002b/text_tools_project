@@ -9,7 +9,7 @@ The project compares marker frequencies across five longitudinal rounds and diff
 
 ## Research Question
 
-How do the frequency and distribution of selected verbal morphology markers change across five longitudinal rounds in child L2 English learners, and how do these patterns vary according to children's L1 backgrounds?
+How do the frequency and distribution of verbal morphology markers change across five longitudinal rounds in child L2 English learners, and how do these patterns vary according to children's L1 backgrounds?
 
 ## Data
 
